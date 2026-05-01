@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Direktori Layanan Publik | Inovasi Bulukumba</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#001b3c",
+                    "outline-variant": "#c4c6cf",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-container-high": "#e5e9eb",
+                    "background": "#f7fafc",
+                    "on-error": "#ffffff",
+                    "on-background": "#181c1e",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#7db6ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "outline": "#74777f",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#004881",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "primary-fixed-dim": "#adc7f7",
+                    "primary-fixed": "#d6e3ff",
+                    "secondary": "#1960a3",
+                    "surface-dim": "#d7dadc",
+                    "surface": "#f7fafc",
+                    "on-secondary-fixed": "#001c38",
+                    "secondary-fixed-dim": "#a2c9ff",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#455f88",
+                    "surface-container": "#ebeef0",
+                    "primary": "#002045",
+                    "on-secondary-container": "#00477f",
+                    "secondary-fixed": "#d3e4ff",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#86a0cd",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-surface": "#181c1e",
+                    "inverse-primary": "#adc7f7",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f7fafc",
+                    "tertiary-container": "#cba72f",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-container": "#1a365d",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#43474e",
+                    "surface-variant": "#e0e3e5",
+                    "error": "#ba1a1a",
+                    "tertiary": "#735c00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "lg": "40px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "xl": "64px",
+                    "container-max": "1280px",
+                    "sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "data-mono": ["Inter"],
+                    "body-md": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "label-caps": ["Inter"],
+                    "h2": ["Public Sans"],
+                    "h1": ["Public Sans"],
+                    "h3": ["Public Sans"]
+            },
+            "fontSize": {
+                    "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-sm dark:shadow-none sticky top-0 z-50">
+<div class="flex justify-between items-center w-full h-16 px-6 md:px-12 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold text-blue-900 dark:text-white tracking-tighter font-h3">Inovasi Bulukumba</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Public_Sans'] text-sm tracking-tight hover:text-blue-800 transition-all duration-200" href="#">Innovations</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Public_Sans'] text-sm tracking-tight hover:text-blue-800 transition-all duration-200" href="#">Statistics</a>
+<a class="text-blue-900 dark:text-white font-semibold border-b-2 border-yellow-500 pb-1 font-['Public_Sans'] text-sm tracking-tight" href="#">Public Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Public_Sans'] text-sm tracking-tight hover:text-blue-800 transition-all duration-200" href="#">Guidelines</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden lg:flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-low text-on-surface-variant text-sm font-medium border border-outline-variant">
+<span class="material-symbols-outlined text-[18px]">search</span>
+<span>Cari Layanan...</span>
+</button>
+<button class="bg-primary text-white px-6 py-2 rounded-lg font-medium text-sm hover:opacity-90 transition-all Active:scale-95">Masuk Portal</button>
+</div>
+</div>
+</nav>
+<main class="max-w-[1280px] mx-auto px-6 md:px-12 py-12">
+<!-- Hero Section -->
+<header class="mb-16">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="max-w-2xl">
+<h1 class="font-h1 text-h1 text-primary mb-4">Layanan Publik Digital</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Direktori komprehensif layanan pemerintah Kabupaten Bulukumba yang telah bertransformasi melalui inovasi digital untuk kemudahan masyarakat.</p>
+</div>
+<div class="flex gap-2">
+<div class="bg-white p-4 rounded-xl shadow-sm border border-slate-100 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary">42+</div>
+<div class="text-xs font-label-caps text-on-surface-variant uppercase">Inovasi Aktif</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Search & Filter Bar -->
+<section class="mb-12 sticky top-20 z-40 bg-background/80 backdrop-blur-md py-4">
+<div class="flex flex-col md:flex-row gap-4 items-center">
+<div class="relative w-full md:flex-1">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3 rounded-xl border border-outline-variant bg-white focus:ring-2 focus:ring-secondary/20 focus:border-secondary transition-all outline-none" placeholder="Cari layanan berdasarkan nama, kategori, atau instansi..." type="text"/>
+</div>
+<div class="flex gap-2 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 no-scrollbar">
+<button class="px-6 py-3 bg-primary text-white rounded-xl font-medium whitespace-nowrap shadow-md">Semua</button>
+<button class="px-6 py-3 bg-white text-on-surface-variant border border-outline-variant rounded-xl font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">Kesehatan</button>
+<button class="px-6 py-3 bg-white text-on-surface-variant border border-outline-variant rounded-xl font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">Perizinan</button>
+<button class="px-6 py-3 bg-white text-on-surface-variant border border-outline-variant rounded-xl font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">Kependudukan</button>
+<button class="px-6 py-3 bg-white text-on-surface-variant border border-outline-variant rounded-xl font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">Pendidikan</button>
+</div>
+</div>
+</section>
+<!-- Content Grid (Bento Style) -->
+<div class="bento-grid">
+<!-- Featured Card Large -->
+<div class="col-span-12 lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col md:flex-row group hover:shadow-lg transition-all duration-300">
+<div class="md:w-1/2 relative h-64 md:h-auto overflow-hidden">
+<img alt="Layanan Kesehatan Digital" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean and modern hospital reception area in Bulukumba featuring sleek digital kiosks and friendly medical staff. The atmosphere is bright with soft natural lighting and a professional color scheme of blues and whites. The setting emphasizes a state-of-the-art healthcare facility that integrates technology for efficient patient management and high-quality public service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw1jNbNoHV8poFKj7iSjPgRiXZnWsglJbHDiy4HM8-FkqiPJF-4J_OCRk2Bol1JmPEzWAChB2io5yUjTXwZ_OUNXgh6OGP8vs9zVLC4-gAhRKaErtiBhkgaIjNaxb5FqGiWjJvp_l_lK7k43bWgQytufli5FXXkkm16Lo_q7MHbFtB5K2EYG612rAat66pQJdaAup-lpf-AKBM5HegAr95APl087Ot--Msi4W1dH_jupQfeTUVho184xwG1ClTESsTItV76xLEc28"/>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Unggulan</div>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-secondary mb-3">
+<span class="material-symbols-outlined text-[20px]" data-icon="health_and_safety">health_and_safety</span>
+<span class="font-label-caps text-xs uppercase">Kesehatan &amp; Kesejahteraan</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-3">E-Sehat Bulukumba</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">Pendaftaran antrean puskesmas dan RSUD secara online. Hindari kerumunan dan pantau jadwal dokter secara real-time dari ponsel Anda.</p>
+<div class="flex flex-wrap gap-4 mb-6">
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span>Seluruh Puskesmas</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="update">update</span>
+<span>Update 2024</span>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold group/btn" href="#">
+                        Buka Portal Layanan 
+                        <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Stats Card -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-primary text-white rounded-2xl p-8 flex flex-col justify-center relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-[160px]" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+</div>
+<h4 class="font-h3 text-xl mb-6">Efisiensi Pelayanan</h4>
+<div class="space-y-6 relative z-10">
+<div>
+<div class="flex justify-between mb-2 text-sm font-medium">
+<span>Kecepatan Respon</span>
+<span>92%</span>
+</div>
+<div class="h-2 bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed w-[92%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2 text-sm font-medium">
+<span>Kepuasan Publik</span>
+<span>4.8/5.0</span>
+</div>
+<div class="h-2 bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed w-[88%]"></div>
+</div>
+</div>
+</div>
+<button class="mt-8 py-3 w-full bg-white/10 hover:bg-white/20 border border-white/30 rounded-xl font-medium transition-colors">Lihat Laporan Statistik</button>
+</div>
+<!-- Service Card 1 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-100 p-6 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-xl flex items-center justify-center text-secondary mb-4">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+</div>
+<h4 class="font-h3 text-lg text-primary mb-2">Sipedas Online</h4>
+<p class="text-sm text-on-surface-variant mb-4">Sistem Pelayanan Administrasi Kependudukan Terintegrasi. Urus KTP, KK, dan Akta dari rumah.</p>
+<div class="pt-4 border-t border-slate-50 flex justify-between items-center">
+<span class="text-xs font-label-caps text-secondary uppercase bg-secondary/10 px-2 py-1 rounded">Disdukcapil</span>
+<a class="text-primary font-bold text-sm" href="#">Akses Layanan</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-100 p-6 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-tertiary-container/20 rounded-xl flex items-center justify-center text-tertiary mb-4">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</div>
+<h4 class="font-h3 text-lg text-primary mb-2">OSS-RBA Bulukumba</h4>
+<p class="text-sm text-on-surface-variant mb-4">Perizinan Berusaha Berbasis Risiko untuk UMKM dan investor secara transparan dan cepat.</p>
+<div class="pt-4 border-t border-slate-50 flex justify-between items-center">
+<span class="text-xs font-label-caps text-secondary uppercase bg-secondary/10 px-2 py-1 rounded">DPMPTSP</span>
+<a class="text-primary font-bold text-sm" href="#">Akses Layanan</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-white rounded-2xl shadow-sm border border-slate-100 p-6 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-on-primary-container/10 rounded-xl flex items-center justify-center text-primary-container mb-4">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+</div>
+<h4 class="font-h3 text-lg text-primary mb-2">Smart School</h4>
+<p class="text-sm text-on-surface-variant mb-4">Portal integrasi data pendidikan, PPDB online, dan monitoring capaian belajar siswa se-Bulukumba.</p>
+<div class="pt-4 border-t border-slate-50 flex justify-between items-center">
+<span class="text-xs font-label-caps text-secondary uppercase bg-secondary/10 px-2 py-1 rounded">Disdikbud</span>
+<a class="text-primary font-bold text-sm" href="#">Akses Layanan</a>
+</div>
+</div>
+<!-- Map Promotion Section -->
+<div class="col-span-12 lg:col-span-12 bg-slate-50 rounded-3xl p-8 md:p-12 flex flex-col lg:flex-row gap-12 items-center">
+<div class="lg:w-1/2">
+<div class="inline-flex items-center gap-2 bg-yellow-100 text-yellow-800 px-4 py-1.5 rounded-full text-xs font-bold mb-6">
+<span class="material-symbols-outlined text-[16px]" data-icon="stars">stars</span>
+<span>Layanan Terdekat</span>
+</div>
+<h2 class="font-h2 text-h2 text-primary mb-6">Temukan Kantor Layanan Publik</h2>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Gunakan peta interaktif kami untuk menemukan titik lokasi layanan publik, kantor kecamatan, dan pusat kesehatan di seluruh penjuru Kabupaten Bulukumba.</p>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="w-6 h-6 text-primary"><span class="material-symbols-outlined" data-icon="check_circle">check_circle</span></div>
+<p class="text-on-surface-variant font-medium">Navigasi Rute Tercepat</p>
+</div>
+<div class="flex gap-4">
+<div class="w-6 h-6 text-primary"><span class="material-symbols-outlined" data-icon="check_circle">check_circle</span></div>
+<p class="text-on-surface-variant font-medium">Jam Operasional &amp; Kontak Langsung</p>
+</div>
+</div>
+<button class="mt-10 px-8 py-4 bg-primary text-white rounded-xl font-bold shadow-lg hover:shadow-xl transition-all">Lihat Peta Interaktif</button>
+</div>
+<div class="lg:w-1/2 w-full">
+<div class="bg-white p-4 rounded-2xl shadow-xl rotate-2 hover:rotate-0 transition-transform duration-500">
+<div class="aspect-video rounded-xl bg-slate-200 overflow-hidden relative">
+<img alt="Peta Layanan Bulukumba" class="w-full h-full object-cover" data-alt="A detailed digital map interface displaying the geographical landscape of Bulukumba, South Sulawesi. The map is overlaid with clean, professional iconography representing various public service locations such as hospitals, schools, and government offices. The visual style is modern and high-tech, using a soft color palette that complements the overall UI design system." data-location="Bulukumba, Indonesia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfukXOpZ0dl00WF9VorQ9kU_3LXIAIWGg0zTL2ip83l2gU0MlSssNka0euWgGj3VBx5JP12Saj8cafyok577OwWTV4uqEwi3wF3Wg7Te4Lw03HwWbNRc4BHHBlUT6MsN5FIDOgbGcAMa0mvb3FPgfgUQK32LWnaMieu6mE3s_s0di1GqcutTIvdcVot5JNrjqU0KBaSMmxXvrYsOTE65dN8Pb0ceT2SBPi6mj25T-39bXh30Pe4XE2H6AFKLCwRg9SLYr94ONf1mg"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<div class="w-16 h-16 bg-white rounded-full flex items-center justify-center text-primary shadow-xl">
+<span class="material-symbols-outlined text-[32px]" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-16 flex justify-center">
+<button class="flex items-center gap-2 px-8 py-3 bg-white border border-outline-variant text-primary font-bold rounded-xl hover:bg-surface-container-low transition-colors">
+                Tampilkan Layanan Lainnya
+                <span class="material-symbols-outlined" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+<div class="w-full py-12 px-6 md:px-12 flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto">
+<div class="mb-8 md:mb-0">
+<div class="text-lg font-black text-blue-900 dark:text-blue-100 font-['Public_Sans'] mb-2">Inovasi Bulukumba</div>
+<p class="font-['Public_Sans'] text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400">© 2024 Pemerintah Kabupaten Bulukumba.<br/>Layanan Inovasi Digital untuk Masyarakat.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-['Public_Sans'] text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 transition-opacity duration-300" href="#">Kontak</a>
+<a class="font-['Public_Sans'] text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 transition-opacity duration-300" href="#">Kebijakan Privasi</a>
+<a class="font-['Public_Sans'] text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 transition-opacity duration-300" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-['Public_Sans'] text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 transition-opacity duration-300" href="#">Peta Situs</a>
+</div>
+</div>
+</footer>
+</body></html>

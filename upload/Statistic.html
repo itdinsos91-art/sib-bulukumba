@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#001b3c",
+                    "outline-variant": "#c4c6cf",
+                    "tertiary-fixed": "#ffe088",
+                    "surface-container-high": "#e5e9eb",
+                    "background": "#f7fafc",
+                    "on-error": "#ffffff",
+                    "on-background": "#181c1e",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#7db6ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "outline": "#74777f",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#004881",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "primary-fixed-dim": "#adc7f7",
+                    "primary-fixed": "#d6e3ff",
+                    "secondary": "#1960a3",
+                    "surface-dim": "#d7dadc",
+                    "surface": "#f7fafc",
+                    "on-secondary-fixed": "#001c38",
+                    "secondary-fixed-dim": "#a2c9ff",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#455f88",
+                    "surface-container": "#ebeef0",
+                    "primary": "#002045",
+                    "on-secondary-container": "#00477f",
+                    "secondary-fixed": "#d3e4ff",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#86a0cd",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-surface": "#181c1e",
+                    "inverse-primary": "#adc7f7",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f7fafc",
+                    "tertiary-container": "#cba72f",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-container": "#1a365d",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#43474e",
+                    "surface-variant": "#e0e3e5",
+                    "error": "#ba1a1a",
+                    "tertiary": "#735c00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "lg": "40px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "xl": "64px",
+                    "container-max": "1280px",
+                    "sm": "12px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "data-mono": ["Inter"],
+                    "body-md": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "label-caps": ["Inter"],
+                    "h2": ["Public Sans"],
+                    "h1": ["Public Sans"],
+                    "h3": ["Public Sans"]
+            },
+            "fontSize": {
+                    "data-mono": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-bar { transition: height 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-sm dark:shadow-none docked full-width top-0 z-50 sticky">
+<nav class="flex justify-between items-center w-full h-16 px-6 md:px-12 max-w-[1280px] mx-auto font-['Public_Sans'] text-sm tracking-tight">
+<div class="text-xl font-bold text-blue-900 dark:text-white tracking-tighter">Inovasi Bulukumba</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 dark:hover:text-blue-200 transition-all duration-200" href="#">Innovations</a>
+<a class="text-blue-900 dark:text-white font-semibold border-b-2 border-yellow-500 pb-1 hover:text-blue-800 dark:hover:text-blue-200 transition-all duration-200" href="#">Statistics</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 dark:hover:text-blue-200 transition-all duration-200" href="#">Public Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 dark:hover:text-blue-200 transition-all duration-200" href="#">Guidelines</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container border-none rounded-full text-xs focus:ring-2 focus:ring-primary w-64 transition-all" placeholder="Cari data..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-semibold text-xs active:opacity-80 active:scale-95 transition-all">Masuk Portal</button>
+</div>
+</nav>
+</header>
+<main class="max-w-[1280px] mx-auto px-6 md:px-12 py-10">
+<!-- Header Section -->
+<div class="mb-lg">
+<h1 class="font-h1 text-h1 text-primary mb-2">Statistik Inovasi Daerah</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Transparansi data perkembangan inovasi di Kabupaten Bulukumba. Memantau pertumbuhan, performa instansi, dan kategori layanan publik secara real-time.</p>
+</div>
+<!-- Key Metrics Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-lg">
+<!-- Total Innovations Card -->
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)] border-t-4 border-tertiary-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">TOTAL INOVASI</span>
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-1 rounded-lg">lightbulb</span>
+</div>
+<div class="font-h2 text-h2 text-primary">1,248</div>
+</div>
+<div class="mt-4 flex items-center text-xs font-semibold text-green-600">
+<span class="material-symbols-outlined text-sm mr-1">trending_up</span>
+<span>12% dari tahun lalu</span>
+</div>
+</div>
+<!-- Active Agencies -->
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)] border-t-4 border-primary-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">OPD AKTIF</span>
+<span class="material-symbols-outlined text-primary bg-secondary-fixed p-1 rounded-lg">corporate_fare</span>
+</div>
+<div class="font-h2 text-h2 text-primary">42</div>
+</div>
+<div class="mt-4 flex items-center text-xs font-semibold text-slate-500">
+<span>Partisipasi 95% Instansi</span>
+</div>
+</div>
+<!-- Public Impact -->
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)] border-t-4 border-tertiary-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">INDEKS KEPUASAN</span>
+<span class="material-symbols-outlined text-tertiary bg-tertiary-fixed p-1 rounded-lg">sentiment_very_satisfied</span>
+</div>
+<div class="font-h2 text-h2 text-primary">88.4</div>
+</div>
+<div class="mt-4 flex items-center text-xs font-semibold text-green-600">
+<span class="material-symbols-outlined text-sm mr-1">verified</span>
+<span>Kategori Sangat Baik</span>
+</div>
+</div>
+<!-- Implementation Rate -->
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)] border-t-4 border-primary-container flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant">IMPLEMENTASI</span>
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-1 rounded-lg">rocket_launch</span>
+</div>
+<div class="font-h2 text-h2 text-primary">76%</div>
+</div>
+<div class="mt-4 flex items-center text-xs font-semibold text-blue-600">
+<span>948 Inovasi Berjalan</span>
+</div>
+</div>
+</div>
+<!-- Charts Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Innovation Growth Trends (Large Area Chart Placeholder) -->
+<div class="lg:col-span-2 bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)]">
+<div class="flex items-center justify-between mb-lg">
+<h3 class="font-h3 text-h3 text-primary">Tren Pertumbuhan Inovasi</h3>
+<div class="flex gap-2">
+<button class="px-3 py-1 text-xs font-bold bg-primary text-white rounded">5 Tahun</button>
+<button class="px-3 py-1 text-xs font-bold bg-surface-container text-on-surface-variant rounded">Tahunan</button>
+</div>
+</div>
+<div class="relative h-[300px] w-full flex items-end justify-between px-4 pb-8 border-l border-b border-slate-200">
+<!-- Fake Area Chart Visual -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-12 bg-primary/10 rounded-t-lg h-24 group-hover:bg-primary/20 transition-all relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-bold text-primary">240</div>
+</div>
+<span class="text-xs font-data-mono text-slate-500">2020</span>
+</div>
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-12 bg-primary/20 rounded-t-lg h-32 group-hover:bg-primary/30 transition-all relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-bold text-primary">310</div>
+</div>
+<span class="text-xs font-data-mono text-slate-500">2021</span>
+</div>
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-12 bg-primary/30 rounded-t-lg h-44 group-hover:bg-primary/40 transition-all relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-bold text-primary">480</div>
+</div>
+<span class="text-xs font-data-mono text-slate-500">2022</span>
+</div>
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-12 bg-primary/50 rounded-t-lg h-56 group-hover:bg-primary/60 transition-all relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-bold text-primary">720</div>
+</div>
+<span class="text-xs font-data-mono text-slate-500">2023</span>
+</div>
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-12 bg-primary rounded-t-lg h-64 group-hover:brightness-110 transition-all relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 text-xs font-bold text-primary">1248</div>
+</div>
+<span class="text-xs font-data-mono text-slate-500 font-bold">2024</span>
+</div>
+<!-- Chart Background Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between pointer-events-none opacity-10">
+<div class="border-t border-slate-900 w-full"></div>
+<div class="border-t border-slate-900 w-full"></div>
+<div class="border-t border-slate-900 w-full"></div>
+<div class="border-t border-slate-900 w-full"></div>
+</div>
+</div>
+</div>
+<!-- Innovations by Category (Pie Chart Visual) -->
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)]">
+<h3 class="font-h3 text-h3 text-primary mb-lg">Kategori Inovasi</h3>
+<div class="relative flex justify-center mb-8">
+<!-- Circular Gauge Visual -->
+<div class="w-48 h-48 rounded-full border-[16px] border-slate-100 relative flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-[16px] border-primary border-r-transparent border-b-transparent -rotate-45"></div>
+<div class="absolute inset-0 rounded-full border-[16px] border-tertiary-container border-l-transparent border-t-transparent border-r-transparent rotate-45"></div>
+<div class="text-center">
+<div class="text-2xl font-bold text-primary">3 Utama</div>
+<div class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Layanan Publik</div>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="text-sm font-medium">Digital &amp; IT</span>
+</div>
+<span class="text-sm font-data-mono font-bold">45%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-tertiary-container"></div>
+<span class="text-sm font-medium">Sosial Budaya</span>
+</div>
+<span class="text-sm font-data-mono font-bold">30%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-slate-200"></div>
+<span class="text-sm font-medium">Tata Kelola</span>
+</div>
+<span class="text-sm font-data-mono font-bold">25%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Top Performing Agencies Section -->
+<div class="mt-lg grid grid-cols-1 md:grid-cols-2 gap-gutter items-stretch">
+<div class="bg-white rounded-xl p-md shadow-[0_2px_4px_rgba(0,32,69,0.1)]">
+<div class="flex items-center justify-between mb-lg">
+<h3 class="font-h3 text-h3 text-primary">Instansi Terproduktif</h3>
+<span class="text-xs font-bold text-primary underline cursor-pointer">Lihat Semua</span>
+</div>
+<div class="space-y-6">
+<!-- Agency Row 1 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Dinas Kesehatan</span>
+<span class="text-primary">124 Inovasi</span>
+</div>
+<div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%] rounded-full"></div>
+</div>
+</div>
+<!-- Agency Row 2 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Dinas Kependudukan &amp; Capil</span>
+<span class="text-primary">98 Inovasi</span>
+</div>
+<div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[70%] rounded-full"></div>
+</div>
+</div>
+<!-- Agency Row 3 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Dinas Pendidikan</span>
+<span class="text-primary">82 Inovasi</span>
+</div>
+<div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[60%] rounded-full"></div>
+</div>
+</div>
+<!-- Agency Row 4 -->
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Kecamatan Ujung Bulu</span>
+<span class="text-primary">54 Inovasi</span>
+</div>
+<div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container w-[45%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Achievement / Info Card -->
+<div class="relative overflow-hidden rounded-xl bg-primary text-white flex items-center">
+<img alt="Bulukumba Excellence" class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30" data-alt="A wide angle high-key photograph of modern Indonesian government office interiors with professional civil servants working on digital workstations. The lighting is bright and natural coming from large glass windows, reflecting a transparent and modern governance atmosphere. The color palette consists of deep blues and professional grays, symbolizing stability and digital transformation in South Sulawesi." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdVEk32u7vur4BaV3zlZLK5603SAl-SCZxZeJx2gJ-XXfrPk-wXOJCpkewH24m5OpApCQqqrrwdyzf3nh7Ul-S7rwct4AvFgsRzKI97j7hBbG9NGp1306nP5GkfoCtSD1pM1X14BymfIyKVhxuIcqyMrHe4NGmtdnUeH5PECeQpMQZxPN_L4BYFgbFPxkXeUFaY4E2VtmhJTYSc4KOJ8oOARgq285kvmVmwlNC8iLVkI-xkDbjMjAEF434cOYRqu1iH6vXbJ2pUt0"/>
+<div class="relative z-10 p-lg max-w-md">
+<div class="inline-block px-3 py-1 bg-tertiary-container text-on-tertiary-container text-[10px] font-black uppercase tracking-tighter rounded mb-4">Pencapaian 2024</div>
+<h3 class="text-2xl font-bold mb-4">Kabupaten Paling Inovatif di Sulawesi Selatan</h3>
+<p class="text-sm text-slate-200 mb-6 leading-relaxed">Penghargaan diberikan atas keberhasilan mengintegrasikan lebih dari 200 layanan publik ke dalam platform digital satu pintu selama kurun waktu 12 bulan terakhir.</p>
+<button class="bg-white text-primary px-6 py-3 rounded-lg font-bold text-sm shadow-xl active:scale-95 transition-transform">Baca Selengkapnya</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 full-width bottom-0">
+<div class="w-full py-12 px-6 md:px-12 flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto font-['Public_Sans'] text-xs uppercase tracking-widest">
+<div class="mb-8 md:mb-0">
+<div class="text-lg font-black text-blue-900 dark:text-blue-100 mb-2">Inovasi Bulukumba</div>
+<p class="max-w-xs normal-case tracking-normal text-slate-500 font-medium">© 2024 Pemerintah Kabupaten Bulukumba. Layanan Inovasi Digital untuk Masyarakat.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 dark:hover:text-blue-300 transition-opacity duration-300" href="#">Kontak</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 dark:hover:text-blue-300 transition-opacity duration-300" href="#">Kebijakan Privasi</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 dark:hover:text-blue-300 transition-opacity duration-300" href="#">Syarat &amp; Ketentuan</a>
+<a class="text-slate-500 dark:text-slate-400 hover:underline hover:text-blue-700 dark:hover:text-blue-300 transition-opacity duration-300" href="#">Peta Situs</a>
+</div>
+</div>
+</footer>
+</body></html>

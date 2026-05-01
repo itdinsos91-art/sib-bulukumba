@@ -1,0 +1,224 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// User Model
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  password      String
+  name          String?
+  role          String   @default("user") // admin, opd, penilai, user
+  opd           String?   // Nama OPD untuk role OPD
+  position      String?   // Jabatan
+  avatar        String?
+  phone         String?
+  isActive      Boolean  @default(true)
+  emailVerified DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  innovations   Innovation[]
+  evaluations   Evaluation[]
+  sentMessages   Message[]     @relation("SentMessages")
+  receivedMessages Message[]   @relation("ReceivedMessages")
+  sessions      Session[]
+  notifications Notification[]
+  documents     Document[]
+  auditLogs    AuditLog[]
+}
+
+// Session Model for authentication
+model Session {
+  id           String   @id @default(cuid())
+  userId       String
+  sessionToken String   @unique
+  expires      DateTime
+  createdAt    DateTime @default(now())
+  
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// Innovation Model
+model Innovation {
+  id          String   @id @default(cuid())
+  title       String
+  slug        String   @unique
+  description String
+  category    String   // Digital, Sosial, Governance, Environment, Kesehatan, Pendidikan, Administrasi
+  opd         String   // Organisasi Perangkat Daerah
+  status      String   @default("Uji Coba") // Uji Coba, Implementasi, Selesai
+  imageUrl    String?
+  badge       String?  // TOP 45 KIPP, Unggulan, etc.
+  
+  // Scoring fields
+  totalScore   Float?
+  sentimentScore Float?
+  feedbackCount Int      @default(0)
+  
+  // Relations
+  authorId    String
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  
+  // Relations to evaluations and documents
+  evaluations  Evaluation[]
+  documents    Document[]
+  
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+// Evaluation Model for scoring innovations
+model Evaluation {
+  id              String   @id @default(cuid())
+  
+  // Scoring criteria (IGA - Indeks Gaya Abdi)
+  benefit         Float    @default(0)
+  innovation      Float    @default(0)
+  creativity      Float    @default(0)
+  implementation Float    @default(0)
+  
+  // Total score (average of all criteria)
+  totalScore      Float    @default(0)
+  
+  // AI suggestions
+  aiSuggestions    String?
+  aiConfidence    Float?
+  
+  // Evaluator notes
+  notes           String?
+  
+  // Status
+  status          String   @default("Draft") // Draft, Submitted, Approved, Rejected
+  
+  // Relations
+  innovationId    String
+  innovationObj  Innovation @relation(fields: [innovationId], references: [id], onDelete: Cascade)
+  
+  evaluatorId     String
+  evaluator       User       @relation(fields: [evaluatorId], references: [id], onDelete: Cascade)
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+// Message Model for conversations
+model Message {
+  id        String   @id @default(cuid())
+  content   String
+  isRead    Boolean  @default(false)
+  
+  // Relations
+  senderId  String
+  sender    User   @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  
+  receiverId String?
+  receiver  User?  @relation("ReceivedMessages", fields: [receiverId], references: [id], onDelete: Cascade)
+  
+  // For group messages (optional, can be null for direct messages)
+  groupId   String?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Notification Model
+model Notification {
+  id        String   @id @default(cuid())
+  type      String   // info, warning, error, success
+  title     String
+  message   String
+  isRead    Boolean  @default(false)
+  actionUrl String?
+  
+  // Relations
+  userId    String
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  createdAt DateTime @default(now())
+}
+
+// Document Model for file uploads
+model Document {
+  id          String   @id @default(cuid())
+  filename    String
+  originalName String
+  mimeType    String   // application/pdf, image/jpeg, etc.
+  size        Int       // in bytes
+  url         String
+  
+  // Document type
+  docType     String   // innovation_attachment, evaluation_evidence, profile_photo, etc.
+  
+  // Relations
+  innovationId String?
+  innovation   Innovation? @relation(fields: [innovationId], references: [id], onDelete: Cascade)
+  
+  userId      String
+  user        User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  uploadedAt  DateTime @default(now())
+}
+
+// Post Model (keep existing)
+model Post {
+  id        String   @id @default(cuid())
+  title     String
+  content   String?
+  published Boolean  @default(false)
+  authorId  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// PublicService Model (keep existing)
+model PublicService {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String
+  category    String   // Kesehatan, Perizinan, Kependudukan, Pendidikan, etc.
+  opd         String   // Organisasi Perangkat Daerah
+  status      String   @default("Aktif") // Aktif, Non-Aktif
+  imageUrl    String?
+  updatedAt   String   // e.g., "Update 2024"
+  createdAt   DateTime @default(now())
+}
+
+// Statistic Model (keep existing)
+model Statistic {
+  id               String   @id @default(cuid())
+  key              String   @unique // total_innovations, opd_terlibat, terimplementasi, penghargaan
+  value            String
+  label            String
+  percentageChange String?  // e.g., "12%", "+5%"
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+// AuditLog Model for tracking user actions
+model AuditLog {
+  id          String   @id @default(cuid())
+  action      String   // CREATE, UPDATE, DELETE, LOGIN, LOGOUT, UPLOAD, DOWNLOAD
+  entity      String   // User, Innovation, Evaluation, Document, Notification, etc.
+  entityId    String?  // ID of the entity that was acted upon
+  description String
+  ipAddress   String?
+  userAgent   String?
+  metadata    String?  // JSON string for additional context
+
+  // Relation
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
+}
